@@ -1,0 +1,27 @@
+{
+  "slug": "shopee-br-ads-roas-profit-floor-automator",
+  "name": "Shopee-BR-Ads-ROAS-Profit-Floor-Automator",
+  "platform": "shopee",
+  "niche": "Shopee Open Platform • Ads Profitability & Inventory Control",
+  "pitch_summary": "Automatically pauses Shopee Ads campaigns when real-time unit economics (Sale Price - COGS - 14% Commission - 6% FSS - Fixed Tax - Ad Spend) drop below a pre-defined net margin floor, preventing 'vanity sales' that erode capital.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "sync_realtime_ad_spend",
+    "calculate_net_margin_per_sku",
+    "auto_pause_unprofitable_campaigns"
+  ],
+  "sample_payload": {
+    "sku_id": "BR-KIT-9982-X",
+    "cogs_brl": 45.5,
+    "min_margin_threshold_pct": 0.12,
+    "fss_enabled": true,
+    "fixed_tax_per_item": 3.0,
+    "current_ad_spend_allocation": 12.4
+  },
+  "scopes": [
+    "seller.order",
+    "seller.product",
+    "seller.ads"
+  ],
+  "payment_url": "https://buy.stripe.com/4gMaEZ0NHg8Gc0s0VJ9MZ0l"
+}
